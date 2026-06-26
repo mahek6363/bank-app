@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="card p-4 shadow">
+<h4>Create Account</h4>
+
+<form method="POST">
+<input name="name" class="form-control mb-2" placeholder="Customer Name" required>
+<input name="account_no" class="form-control mb-2" placeholder="Account Number" required>
+<input name="balance" class="form-control mb-3" placeholder="Initial Balance" required>
+
+<button class="btn btn-primary w-100">Create Account</button>
+</form>
+</div>
+
+{% endblock %}

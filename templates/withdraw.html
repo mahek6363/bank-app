@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="card p-4 shadow">
+<h4>Withdraw Money</h4>
+
+<form method="POST">
+<input name="account_no" class="form-control mb-2" placeholder="Account Number" required>
+<input name="amount" class="form-control mb-3" placeholder="Amount" required>
+
+<button class="btn btn-danger w-100">Withdraw</button>
+</form>
+</div>
+
+{% endblock %}

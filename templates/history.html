@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="card p-4 shadow">
+<h4>Transaction History ({{ acc }})</h4>
+
+<table class="table table-bordered mt-3">
+<tr><th>ID</th><th>Type</th><th>Amount</th><th>Date</th></tr>
+
+{% for t in data %}
+<tr>
+<td>{{ t[0] }}</td>
+<td>
+{% if t[2] == 'Deposit' %}
+<span class="text-success">Deposit</span>
+{% else %}
+<span class="text-danger">Withdraw</span>
+{% endif %}
+</td>
+<td>₹ {{ t[3] }}</td>
+<td>{{ t[4] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+{% endblock %}
